@@ -1,0 +1,32 @@
+{
+	"commandBanned": {},
+	"envGlobal": {
+		"weatherApiKey": "d7e795ae6a0d44aaa8abb1a0a7ac19e4",
+		"goatbotApikey": ""
+	},
+	"envCommands": {
+		"daily": {
+			"rewardDay1": {
+				"coin": 750,
+				"exp": 50
+			}
+		},
+		"notification": {
+			"delayPerGroup": 500
+		},
+		"rank": {
+			"deltaNext": 20
+		},
+		"rankup": {
+			"deltaNext": 20
+		},
+		"appstore": {
+			"limitResult": 10
+		}
+	},
+	"envEvents": {
+		"logsbot": {
+			"allow": true
+		}
+	}
+}
